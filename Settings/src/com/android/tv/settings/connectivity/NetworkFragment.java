@@ -315,7 +315,7 @@ public class NetworkFragment extends SettingsPreferenceFragment implements
         if (!mIsWifiHardwarePresent) {
             mEnableWifiPref.setVisible(false);
         }
-        mThreadNetworkPref.setVisible(mThreadNetworkHelperOptional.isPresent());
+        //mThreadNetworkPref.setVisible(mThreadNetworkHelperOptional.isPresent());
         Preference networkDiagnosticsPref = findPreference(KEY_NETWORK_DIAGNOSTICS);
         Intent networkDiagnosticsIntent = makeNetworkDiagnosticsIntent();
         if (networkDiagnosticsIntent != null) {
